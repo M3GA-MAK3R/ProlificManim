@@ -8,7 +8,8 @@ animation and the printed part are guaranteed to describe identical geometry.
 This is the "first principles" payoff: derive once, render and fabricate from
 the same source.
 
-Note: keep burr_math.py importable (copy it alongside, or add it to PYTHONPATH).
+Requires the shared math package:
+    pip install git+https://github.com/M3GA-MAK3R/prolific-cad-math.git
 """
 
 from __future__ import annotations
@@ -24,7 +25,7 @@ from manimlib import (  # type: ignore
     RIGHT,
 )
 
-from burr_math import standard_six_piece_burr
+from prolific_cad_math import standard_six_piece_burr
 
 
 # Assembly transforms mirror burr_blender._ASSEMBLY (units, not mm).

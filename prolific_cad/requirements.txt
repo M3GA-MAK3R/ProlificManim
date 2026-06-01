@@ -1,0 +1,2 @@
+# Shared first-principles geometry math core (single source of truth).
+prolific-cad-math @ git+https://github.com/M3GA-MAK3R/prolific-cad-math.git
